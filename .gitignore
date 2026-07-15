@@ -1,0 +1,9 @@
+node_modules/
+.DS_Store
+
+# Licensed VectorStock source formats — do not redistribute on GitHub.
+# The web-ready .png/.svg/.jpg variants remain tracked.
+images/**/*.ai
+images/**/*.eps
+images/**/*.pdf
+images/**/*.zip

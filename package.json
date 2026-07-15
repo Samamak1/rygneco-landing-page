@@ -1,0 +1,19 @@
+{
+  "name": "rygneco-landing-page",
+  "version": "1.0.0",
+  "description": "RYGNeco - Intelligent E-Waste Management Platform Landing Page",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "live-server"
+  },
+  "keywords": [
+    "e-waste",
+    "recycling",
+    "sustainability",
+    "ESG",
+    "ITAD"
+  ],
+  "author": "RYGNeco",
+  "license": "ISC"
+} 
