@@ -1,7 +1,8 @@
 {
   "name": "rygneco-landing-page",
   "version": "1.0.0",
-  "description": "RYGNeco - Intelligent E-Waste Management Platform Landing Page",
+  "description": "Sanitized RYGNeco product-positioning prototype with fictional workflow data",
+  "private": true,
   "main": "index.html",
   "scripts": {
     "start": "python -m http.server 8000",
@@ -15,5 +16,5 @@
     "ITAD"
   ],
   "author": "RYGNeco",
-  "license": "ISC"
-} 
+  "license": "UNLICENSED"
+}

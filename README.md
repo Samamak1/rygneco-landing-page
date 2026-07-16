@@ -1,6 +1,6 @@
 # RYGNeco Go-to-Market Landing Page - Positioning Prototype
 
-> **Status:** 2025 marketing and product-positioning prototype with demonstration data. It is not a live representation of verified certifications, customer outcomes, tax benefits, carbon results or credits, blockchain capability, regulatory compliance, independent assurance, or guaranteed financial returns. Do not deploy the current page externally without reviewing and removing unsupported in-page claims.
+> **Status:** Sanitized 2025 product-positioning prototype with conspicuous demonstration labels and fictional workflow data. It is not a live service representation and makes no operating, customer, financial, environmental, certification, assurance, or regulatory claim.
 
 ## Business problem
 
@@ -14,7 +14,7 @@ As co-founder and program lead, **Sama Mushtaq** connected operating strategy to
 
 - framing the customer problem and value proposition;
 - translating field and product workflows into page requirements;
-- defining the narrative hierarchy, sections, calls to action, and calculator concept;
+- defining the narrative hierarchy, sections, calls to action, and scenario-control concept;
 - coordinating design and development contributors;
 - reviewing whether the page communicated operational transparency and client-reporting value;
 - identifying capabilities that required evidence, partner validation, or specialist review before launch.
@@ -26,10 +26,9 @@ This repository is a product-positioning artifact. It does not claim that Sama p
 | Contribution | Owner / creator | Status |
 |---|---|---|
 | Positioning, product requirements, content hierarchy, and review criteria | Sama Mushtaq | Program/product leadership |
-| Technical implementation | RYGNeco development contributors | Static prototype; contributor details should be verified and retained |
 | Brand and interface direction | RYGNeco collaboration | Prototype design |
-| Illustration packs under `images/` | Third-party VectorStock assets | License and public redistribution rights require review |
-| Metrics, customer names, calculator outputs, certification badges, and service claims | Demonstration content unless separately sourced | Not operating evidence |
+| HTML, CSS, and JavaScript shell | RYGNeco development contributors | Static prototype; contributor details should be verified and retained |
+| Sample workflow quantities and allocations | Fictional demonstration content | Not operating evidence |
 
 Git commit ownership is not sufficient by itself to establish exclusive design, content, or implementation authorship.
 
@@ -37,13 +36,13 @@ Git commit ownership is not sufficient by itself to establish exclusive design, 
 
 The static page tests a possible journey through:
 
-1. a value-oriented hero and dashboard preview;
+1. a workflow-oriented hero and dashboard preview;
 2. operational and reporting differentiators;
-3. a value-recovery narrative;
-4. an interactive scenario calculator;
+3. an intake-to-reporting narrative;
+4. an interactive workflow-allocation scenario;
 5. a four-step process explanation;
-6. trust and proof placeholders;
-7. a call-to-action and contact footer.
+6. claim-control guardrails;
+7. a prototype-status footer.
 
 These are positioning and interface hypotheses, not verified service capabilities.
 
@@ -51,20 +50,19 @@ These are positioning and interface hypotheses, not verified service capabilitie
 
 | Prototype hypothesis | What the artifact shows | What it does not establish |
 |---|---|---|
-| Asset recovery can strengthen the service proposition | Page structure, explanatory copy, and an illustrative calculator | Guaranteed resale value, payout percentage, buyer access, or customer return |
-| Operational records can improve transparency | Dashboard and process concepts | Live chain-of-custody data, blockchain implementation, or audit assurance |
-| Client reporting can increase perceived value | Reporting and impact-message concepts | Verified ESG results, compliance, carbon credits, or external assurance |
-| Financial and tax fields may matter to buyers | A calculator interface and content placeholders | Tax eligibility, appraisal, filing support, legal advice, or audit readiness |
-| Trust content can reduce buying friction | Placeholder badges and result modules | Any certification, partner status, customer relationship, or verified result |
+| Operational records can improve transparency | Dashboard, intake, assessment, and review concepts | Live chain-of-custody data, operating controls, or assurance |
+| Client reporting can increase perceived value | Draft-reporting and evidence-gate concepts | Verified outcomes, customer acceptance, or external assurance |
+| Scenario controls can help teams review workflows | A fictional batch-allocation interaction | A forecast, valuation model, operating methodology, or customer result |
+| Trust content needs explicit claim controls | Prototype guardrails and a release-gate checklist | Any certification, partner status, customer relationship, or verified result |
 
 ## Evidence taxonomy
 
 | Evidence class | Included here | Interpretation |
 |---|---|---|
 | Repository artifact | Handwritten HTML, CSS, and JavaScript prototype | Evidence that the static concept exists |
-| Interaction artifact | Navigation, animation, mobile menu, dashboard preview, and calculator behavior | Demonstrates target interaction only |
-| Demonstration data | Counts, money, environmental values, customer names, badges, and calculator factors | Fictional/illustrative unless a source, date, scope, and owner are attached |
-| Third-party assets | VectorStock files and web-ready exports | Evidence of design inputs, not original RYGNeco illustration authorship |
+| Interaction artifact | Navigation, animation, mobile menu, dashboard preview, and scenario behavior | Demonstrates target interaction only |
+| Demonstration data | Clearly labeled batch counts and simple workflow ratios | Fictional/illustrative only |
+| Rights-risk remediation | Third-party VectorStock source packs and exports were removed from the public repository | No reuse right or authorship claim is inferred from the deleted files |
 | Operating or assurance evidence | None established by this repository | Not claimed |
 
 ## Technical implementation
@@ -73,21 +71,20 @@ The prototype is a standalone static site:
 
 - HTML5 in `index.html`;
 - CSS Grid, Flexbox, responsive styles, and animation in `styles.css`;
-- vanilla JavaScript interactions and calculator logic in `script.js`;
+- vanilla JavaScript interactions and sample-scenario logic in `script.js`;
 - Font Awesome icons;
 - Google Fonts / Inter;
 - no framework and no application build step.
 
-The calculator uses hard-coded per-device demonstration coefficients for profit, tax, environmental, and total-value fields. Those coefficients are placeholders, not a valuation model or calculation methodology.
+The scenario control uses simple, hard-coded ratios to split a fictional batch between testing and draft-disposition states. It is an interface demonstration, not an operating forecast or methodology.
 
 ### Repository layout
 
 ```text
 index.html       Page structure and prototype content
 styles.css       Layout, responsive rules, and animation
-script.js        Navigation, interaction, and illustrative calculator logic
-hexagon/         Supporting graphic
-images/          Third-party illustration packs and web exports
+script.js        Navigation, interaction, and illustrative scenario logic
+hexagon/         Supporting graphic retained from the prototype
 package.json     Repository metadata
 ```
 
@@ -120,17 +117,15 @@ The page was intended for current versions of Chrome, Firefox, Safari, Edge, and
 
 ## Pre-publication gate
 
-The current application content must not be treated as externally approved. Before any public deployment:
+The public archive has been sanitized, but the prototype still must not be represented as an approved operating service. Before any production use:
 
-1. remove or clearly label all demonstration metrics and customer names;
-2. remove unsupported certification badges and absolute compliance language;
-3. remove or validate tax, carbon, financial, partner-network, and blockchain claims;
-4. replace the calculator with sourced assumptions, an approval workflow, and a conspicuous limitations notice - or remove it;
+1. replace all fictional workflow data with governed sources or keep it conspicuously labeled as sample data;
+2. preserve the release gate for every proposed external claim;
+3. document the purpose and methodology of any future calculations;
+4. route specialist claims through legal, security, environmental, and finance review as applicable;
 5. confirm every operating claim with a named owner, source, scope, and date;
 6. complete legal, privacy, accessibility, security, and brand review;
-7. verify rights to publish every image and remove third-party source packs if redistribution is not expressly permitted.
-
-This proposed README does not change or sanitize the current HTML, JavaScript, screenshots, or assets.
+7. verify rights to publish every retained asset. The prior VectorStock source packs and exports were removed because public redistribution rights were unresolved.
 
 ## Potential future work
 
@@ -145,7 +140,7 @@ This proposed README does not change or sanitize the current HTML, JavaScript, s
 ## Limitations and claim controls
 
 - The repository establishes a static concept, not a production service.
-- Displayed customer, financial, environmental, device, and impact values are demonstration content.
+- Displayed workflow quantities are fictional demonstration content and are labeled in the interface.
 - No certification, audit status, regulatory conclusion, tax outcome, carbon methodology, carbon credit, chain-of-custody assurance, or blockchain capability is verified here.
-- Third-party asset licensing must be reviewed; possession of delivered files does not automatically permit public redistribution.
-- No repository license is currently identified. Reuse requires explicit permission and verified contributor rights.
+- Third-party VectorStock packs were removed; the retained `hexagon/` graphic still requires contributor-rights confirmation before reuse outside this archive.
+- The package is marked `UNLICENSED` and `private`; reuse requires explicit permission and verified contributor rights.

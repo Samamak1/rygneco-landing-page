@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>RYGNeco - Transform E-Waste into Business Value</title>
+    <title>RYGNeco - Program Positioning Prototype</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -11,325 +11,285 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
+    <nav class="navbar" aria-label="Prototype navigation">
         <div class="container">
             <div class="nav-wrapper">
                 <div class="logo">
                     <span class="logo-text">RYG<span class="logo-accent">Neco</span></span>
                 </div>
                 <ul class="nav-menu">
-                    <li><a href="#home" class="nav-link">Home</a></li>
-                    <li><a href="#services" class="nav-link">Services</a></li>
-                    <li><a href="#value" class="nav-link">Value Dashboard</a></li>
-                    <li><a href="#process" class="nav-link">Our Process</a></li>
-                    <li><a href="#about" class="nav-link">About</a></li>
-                    <li><a href="#contact" class="nav-link cta-button">Get Started</a></li>
+                    <li><a href="#home" class="nav-link">Concept</a></li>
+                    <li><a href="#services" class="nav-link">Workflows</a></li>
+                    <li><a href="#value" class="nav-link">Scenario</a></li>
+                    <li><a href="#process" class="nav-link">Process</a></li>
+                    <li><a href="#guardrails" class="nav-link cta-button">Guardrails</a></li>
                 </ul>
-                <div class="hamburger">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </div>
+                <button class="hamburger" aria-label="Toggle navigation" type="button">
+                    <span></span><span></span><span></span>
+                </button>
             </div>
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <section class="hero" id="home">
-        <div class="container">
-            <div class="hero-content">
-                <div class="hero-text">
-                    <h1 class="hero-title">
-                        <span class="highlight">Transform E-Waste into Business Value:</span><br>
-                        Profit · Tax Savings · ESG Impact · Compliance
-                    </h1>
-                    <p class="hero-subtitle">
-                        RYGNeco's Intelligence Platform Turns Retired Electronics into Measured Financial & Sustainability Returns
-                    </p>
-                    
-                    <div class="value-proposition">
-                        <h3>Where Responsible Recycling Meets Strategic Value Recovery</h3>
-                        <p>Our certified platform delivers unprecedented transparency and returns:</p>
-                        
-                        <div class="value-grid">
-                            <div class="value-item">
-                                <i class="fas fa-chart-line"></i>
-                                <h4>Real-Time Value Tracking</h4>
-                                <p>Monitor asset values, profit share accruals & environmental impact</p>
-                            </div>
-                            <div class="value-item">
-                                <i class="fas fa-coins"></i>
-                                <h4>Multi-Stream Value Capture</h4>
-                                <p>Profit sharing + tax benefits + carbon credit opportunities</p>
-                            </div>
-                            <div class="value-item">
-                                <i class="fas fa-leaf"></i>
-                                <h4>ESG-Ready Reporting</h4>
-                                <p>Automated sustainability metrics for disclosures</p>
-                            </div>
-                            <div class="value-item">
-                                <i class="fas fa-shield-alt"></i>
-                                <h4>Audit-Proof Compliance</h4>
-                                <p>Chain-of-custody documentation & data destruction certification</p>
-                            </div>
-                        </div>
-                    </div>
+    <main>
+        <section class="hero" id="home">
+            <div class="container">
+                <p class="prototype-banner"><strong>DEMONSTRATION PROTOTYPE</strong> - illustrative interface and fictional sample data only</p>
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1 class="hero-title">
+                            <span class="highlight">Designing a transparent e-waste workflow</span><br>
+                            from intake through client reporting
+                        </h1>
+                        <p class="hero-subtitle">
+                            This concept tests how operators and clients could follow device records, disposition decisions, exceptions, and reporting handoffs in one experience.
+                        </p>
 
-                    <div class="cta-section">
-                        <button class="primary-cta" onclick="openCalculator()">
-                            <i class="fas fa-calculator"></i> DISCOVER YOUR TOTAL VALUE POTENTIAL
-                        </button>
-                        <p class="cta-subtitle">Free Audit · Custom ROI Report · Platform Demo</p>
-                    </div>
-                </div>
-                
-                <div class="hero-visual">
-                    <div class="dashboard-preview">
-                        <div class="dashboard-header">
-                            <span class="dashboard-title">RYGNeco Intelligence Dashboard</span>
-                            <div class="dashboard-dots">
-                                <span></span><span></span><span></span>
-                            </div>
-                        </div>
-                        <div class="dashboard-content">
-                            <div class="metric-card">
-                                <span class="metric-label">Total Value Recovered</span>
-                                <span class="metric-value" id="valueCounter">$0</span>
-                            </div>
-                            <div class="metric-card">
-                                <span class="metric-label">CO2 Emissions Saved</span>
-                                <span class="metric-value">42.3t</span>
-                            </div>
-                            <div class="metric-card">
-                                <span class="metric-label">Devices Processed</span>
-                                <span class="metric-value">1,560</span>
-                            </div>
-                            <div class="metric-card">
-                                <span class="metric-label">Profit Share Active</span>
-                                <span class="metric-value">$3,240</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+                        <div class="value-proposition">
+                            <h3>A program hypothesis made tangible</h3>
+                            <p>The prototype explores four information needs. It does not represent a live service or verified customer result.</p>
 
-    <!-- Key Differentiators -->
-    <section class="differentiators" id="services">
-        <div class="container">
-            <h2 class="section-title">Why RYGNeco Delivers More Value</h2>
-            <div class="diff-grid">
-                <div class="diff-card">
-                    <div class="diff-icon">
-                        <i class="fas fa-money-bill-wave"></i>
-                    </div>
-                    <h3>Profit Sharing</h3>
-                    <p>Earn 15-40% on refurbished sales via our global marketplace</p>
-                </div>
-                <div class="diff-card">
-                    <div class="diff-icon">
-                        <i class="fas fa-file-invoice-dollar"></i>
-                    </div>
-                    <h3>Tax Optimization</h3>
-                    <p>Automated IRS Form 8283 for donated equipment</p>
-                </div>
-                <div class="diff-card">
-                    <div class="diff-icon">
-                        <i class="fas fa-leaf"></i>
-                    </div>
-                    <h3>Carbon Monetization</h3>
-                    <p>Verified emissions data for ESG credits</p>
-                </div>
-                <div class="diff-card">
-                    <div class="diff-icon">
-                        <i class="fas fa-lock"></i>
-                    </div>
-                    <h3>Zero-Risk Compliance</h3>
-                    <p>R2/e-Stewards certified processing with blockchain audit trail</p>
-                </div>
-                <div class="diff-card">
-                    <div class="diff-icon">
-                        <i class="fas fa-chart-bar"></i>
-                    </div>
-                    <h3>Impact Amplification</h3>
-                    <p>Brandable reports showcasing social & environmental impact</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Value Recovery Program -->
-    <section class="profit-section" id="value">
-        <div class="container">
-            <div class="profit-content">
-                <div class="profit-text">
-                    <h2>Value Recovery Program</h2>
-                    <p class="section-subtitle">While others recycle, we recover value:</p>
-                    
-                    <div class="profit-steps">
-                        <div class="step">
-                            <div class="step-number">1</div>
-                            <h4>Device Valuation</h4>
-                            <p>Instant refurb potential assessment</p>
-                        </div>
-                        <div class="step">
-                            <div class="step-number">2</div>
-                            <h4>Global Resale Network</h4>
-                            <p>Access to buyers in 28 countries</p>
-                        </div>
-                        <div class="step">
-                            <div class="step-number">3</div>
-                            <h4>Transparent Profit Sharing</h4>
-                            <p>See exact sale prices & your share</p>
-                        </div>
-                    </div>
-                    
-                    <div class="example-box">
-                        <h4>Example Value Recovery:</h4>
-                        <p>100 laptops → <span class="highlight">$3,200 profit</span> + <span class="highlight">$4,100 tax benefits</span></p>
-                        <small>Profit sharing complements our core mission of ethical e-waste transformation.</small>
-                    </div>
-                </div>
-                
-                <div class="value-calculator">
-                    <h3>Calculate Your Potential Value</h3>
-                    <form id="valueCalc">
-                        <div class="calc-input">
-                            <label>Device Type</label>
-                            <select id="deviceType">
-                                <option value="laptop">Laptops</option>
-                                <option value="desktop">Desktops</option>
-                                <option value="server">Servers</option>
-                                <option value="mobile">Mobile Devices</option>
-                            </select>
-                        </div>
-                        <div class="calc-input">
-                            <label>Quantity</label>
-                            <input type="range" id="quantity" min="10" max="500" value="100">
-                            <span id="quantityDisplay">100</span>
-                        </div>
-                        <div class="calc-results">
-                            <h4>Estimated Total Value:</h4>
-                            <div class="value-breakdown">
-                                <div class="value-line">
-                                    <span>Profit Share:</span>
-                                    <span id="profitValue">$2,400</span>
+                            <div class="value-grid">
+                                <div class="value-item">
+                                    <i class="fas fa-inbox"></i>
+                                    <h4>Intake visibility</h4>
+                                    <p>Organize pickup and device records for review.</p>
                                 </div>
-                                <div class="value-line">
-                                    <span>Tax Benefit:</span>
-                                    <span id="taxValue">$3,800</span>
+                                <div class="value-item">
+                                    <i class="fas fa-list-check"></i>
+                                    <h4>Testing workflow</h4>
+                                    <p>Surface status, ownership, and open exceptions.</p>
                                 </div>
-                                <div class="value-line">
-                                    <span>CO2 Savings:</span>
-                                    <span id="co2Value">12t</span>
+                                <div class="value-item">
+                                    <i class="fas fa-code-branch"></i>
+                                    <h4>Disposition decisions</h4>
+                                    <p>Record proposed next steps and supporting notes.</p>
+                                </div>
+                                <div class="value-item">
+                                    <i class="fas fa-file-lines"></i>
+                                    <h4>Client reporting</h4>
+                                    <p>Assemble traceable fields into a review-ready draft.</p>
                                 </div>
                             </div>
-                            <div class="total-value">
-                                <span>Total Financial Value:</span>
-                                <span id="totalValue">$6,200</span>
+                        </div>
+
+                        <div class="cta-section">
+                            <button class="primary-cta" onclick="openScenario()" type="button">
+                                <i class="fas fa-sliders"></i> EXPLORE THE SAMPLE WORKFLOW
+                            </button>
+                            <p class="cta-subtitle">Fictional records - no operating, customer, financial, or assurance claims</p>
+                        </div>
+                    </div>
+
+                    <div class="hero-visual">
+                        <div class="dashboard-preview">
+                            <div class="dashboard-header">
+                                <span class="dashboard-title">Sample Workflow Dashboard</span>
+                                <div class="dashboard-dots"><span></span><span></span><span></span></div>
+                            </div>
+                            <div class="dashboard-content">
+                                <div class="metric-card">
+                                    <span class="metric-label">Sample batch size</span>
+                                    <span class="metric-value" id="valueCounter">0</span>
+                                </div>
+                                <div class="metric-card">
+                                    <span class="metric-label">Illustrative intake records</span>
+                                    <span class="metric-value">120</span>
+                                </div>
+                                <div class="metric-card">
+                                    <span class="metric-label">Illustrative testing queue</span>
+                                    <span class="metric-value">42</span>
+                                </div>
+                                <div class="metric-card">
+                                    <span class="metric-label">Illustrative disposition records</span>
+                                    <span class="metric-value">78</span>
+                                </div>
+                            </div>
+                            <p class="sample-note">SAMPLE / NOT OPERATING DATA</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="differentiators" id="services">
+            <div class="container">
+                <h2 class="section-title">Workflow modules explored</h2>
+                <div class="diff-grid">
+                    <div class="diff-card">
+                        <div class="diff-icon"><i class="fas fa-calendar-check"></i></div>
+                        <h3>Pickup intake</h3>
+                        <p>Proposed scheduling, ownership, and receipt fields.</p>
+                    </div>
+                    <div class="diff-card">
+                        <div class="diff-icon"><i class="fas fa-magnifying-glass"></i></div>
+                        <h3>Device assessment</h3>
+                        <p>Illustrative testing states, notes, and exception flags.</p>
+                    </div>
+                    <div class="diff-card">
+                        <div class="diff-icon"><i class="fas fa-route"></i></div>
+                        <h3>Disposition planning</h3>
+                        <p>Candidate pathways with a required review checkpoint.</p>
+                    </div>
+                    <div class="diff-card">
+                        <div class="diff-icon"><i class="fas fa-file-circle-check"></i></div>
+                        <h3>Report assembly</h3>
+                        <p>Draft records that remain subject to source validation and approval.</p>
+                    </div>
+                    <div class="diff-card">
+                        <div class="diff-icon"><i class="fas fa-people-group"></i></div>
+                        <h3>Program governance</h3>
+                        <p>Named owners, evidence links, review status, and release gates.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="scenario-section" id="value">
+            <div class="container">
+                <div class="scenario-content">
+                    <div class="scenario-text">
+                        <h2>Illustrative batch scenario</h2>
+                        <p class="section-subtitle">Use the control to see how a hypothetical batch could move through a reporting workflow.</p>
+
+                        <div class="scenario-steps">
+                            <div class="step">
+                                <div class="step-number">1</div>
+                                <h4>Receive</h4>
+                                <p>Create a sample intake record.</p>
+                            </div>
+                            <div class="step">
+                                <div class="step-number">2</div>
+                                <h4>Assess</h4>
+                                <p>Route items through fictional testing states.</p>
+                            </div>
+                            <div class="step">
+                                <div class="step-number">3</div>
+                                <h4>Review</h4>
+                                <p>Prepare draft disposition records for approval.</p>
                             </div>
                         </div>
-                    </form>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- Process Section -->
-    <section class="process" id="process">
-        <div class="container">
-            <h2 class="section-title">Our Intelligent Process</h2>
-            <div class="process-steps">
-                <div class="process-step">
-                    <div class="step-icon">
-                        <i class="fas fa-calendar-check"></i>
+                        <div class="example-box">
+                            <h4>Evidence boundary</h4>
+                            <p>Every displayed figure is generated from a simple illustrative ratio.</p>
+                            <small>No value, outcome, certification, methodology, or customer relationship is established by this page.</small>
+                        </div>
                     </div>
-                    <h3>Schedule</h3>
-                    <p>Book your pickup online or contact us directly</p>
-                </div>
-                <div class="process-arrow">→</div>
-                <div class="process-step">
-                    <div class="step-icon">
-                        <i class="fas fa-truck"></i>
-                    </div>
-                    <h3>Collect</h3>
-                    <p>We safely collect your electronic devices</p>
-                </div>
-                <div class="process-arrow">→</div>
-                <div class="process-step">
-                    <div class="step-icon">
-                        <i class="fas fa-shield-alt"></i>
-                    </div>
-                    <h3>Secure</h3>
-                    <p>Data destruction with certified reporting</p>
-                </div>
-                <div class="process-arrow">→</div>
-                <div class="process-step">
-                    <div class="step-icon">
-                        <i class="fas fa-recycle"></i>
-                    </div>
-                    <h3>Process</h3>
-                    <p>Responsible recycling or refurbishment</p>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- Trust Indicators -->
-    <section class="trust">
-        <div class="container">
-            <div class="trust-content">
-                <div class="certifications">
-                    <h3>Certified & Compliant</h3>
-                    <div class="cert-badges">
-                        <div class="cert-badge">R2v3</div>
-                        <div class="cert-badge">e-Stewards</div>
-                        <div class="cert-badge">NAID</div>
-                        <div class="cert-badge">ISO 14001</div>
-                    </div>
-                </div>
-                <div class="client-ticker">
-                    <h3>Recent Client Impact</h3>
-                    <div class="ticker-item">
-                        <span class="company">Acme Corp:</span>
-                        <span class="value">$24,800 recovered value last quarter</span>
+                    <div class="value-calculator">
+                        <h3>Build a sample workflow scenario</h3>
+                        <form id="valueCalc">
+                            <div class="calc-input">
+                                <label for="deviceType">Illustrative device group</label>
+                                <select id="deviceType">
+                                    <option value="laptop">Laptops</option>
+                                    <option value="desktop">Desktops</option>
+                                    <option value="server">Servers</option>
+                                    <option value="mobile">Mobile devices</option>
+                                </select>
+                            </div>
+                            <div class="calc-input">
+                                <label for="quantity">Sample quantity</label>
+                                <input type="range" id="quantity" min="10" max="500" value="100">
+                                <span id="quantityDisplay">100</span>
+                            </div>
+                            <div class="calc-results">
+                                <h4>Illustrative workflow allocation</h4>
+                                <div class="value-breakdown">
+                                    <div class="value-line"><span>Intake records:</span><span id="intakeValue">100</span></div>
+                                    <div class="value-line"><span>Testing queue:</span><span id="testingValue">35</span></div>
+                                    <div class="value-line"><span>Draft disposition records:</span><span id="dispositionValue">65</span></div>
+                                </div>
+                                <div class="total-value"><span>Selected batch size:</span><span id="totalValue">100</span></div>
+                                <p class="sample-note">SAMPLE / NOT OPERATING DATA</p>
+                            </div>
+                        </form>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Footer -->
+        <section class="process" id="process">
+            <div class="container">
+                <h2 class="section-title">Proposed information flow</h2>
+                <div class="process-steps">
+                    <div class="process-step">
+                        <div class="step-icon"><i class="fas fa-inbox"></i></div>
+                        <h3>Intake</h3>
+                        <p>Capture source records and responsible owner.</p>
+                    </div>
+                    <div class="process-arrow">&rarr;</div>
+                    <div class="process-step">
+                        <div class="step-icon"><i class="fas fa-flask"></i></div>
+                        <h3>Assess</h3>
+                        <p>Record observed condition and open questions.</p>
+                    </div>
+                    <div class="process-arrow">&rarr;</div>
+                    <div class="process-step">
+                        <div class="step-icon"><i class="fas fa-user-check"></i></div>
+                        <h3>Approve</h3>
+                        <p>Review proposed disposition and evidence.</p>
+                    </div>
+                    <div class="process-arrow">&rarr;</div>
+                    <div class="process-step">
+                        <div class="step-icon"><i class="fas fa-file-lines"></i></div>
+                        <h3>Report</h3>
+                        <p>Prepare a draft client record with traceable sources.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="trust" id="guardrails">
+            <div class="container">
+                <div class="trust-content">
+                    <div class="guardrails">
+                        <h3>Prototype guardrails</h3>
+                        <div class="cert-badges">
+                            <div class="cert-badge">ILLUSTRATIVE DATA</div>
+                            <div class="cert-badge">NO CUSTOMER RESULTS</div>
+                            <div class="cert-badge">NO ASSURANCE CLAIMS</div>
+                            <div class="cert-badge">REVIEW BEFORE USE</div>
+                        </div>
+                    </div>
+                    <div class="client-ticker">
+                        <h3>Evidence required before launch</h3>
+                        <div class="ticker-item">
+                            <span class="company">Release gate:</span>
+                            <span class="value">named owner, source, scope, date, methodology, and approval for every external claim</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
     <footer class="footer">
         <div class="container">
             <div class="footer-content">
                 <div class="footer-brand">
                     <h3>RYG<span class="logo-accent">Neco</span></h3>
-                    <p>Ethical E-Waste Intelligence - Where Responsibility Generates Returns</p>
+                    <p>Program positioning prototype - not a live service representation.</p>
                 </div>
                 <div class="footer-links">
-                    <h4>Quick Links</h4>
+                    <h4>Review</h4>
                     <ul>
-                        <li><a href="#services">Services</a></li>
-                        <li><a href="#value">Value Calculator</a></li>
-                        <li><a href="#process">Our Process</a></li>
-                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#services">Workflow modules</a></li>
+                        <li><a href="#value">Sample scenario</a></li>
+                        <li><a href="#guardrails">Guardrails</a></li>
                     </ul>
                 </div>
                 <div class="footer-contact">
-                    <h4>Get Started</h4>
-                    <button class="footer-cta">Schedule Free Audit</button>
-                    <p>info@rygneco.com</p>
+                    <h4>Prototype status</h4>
+                    <button class="footer-cta" onclick="location.href='#home'" type="button">Return to concept</button>
+                    <p>Demonstration artifact only</p>
                 </div>
             </div>
-            <div class="footer-bottom">
-                <p>&copy; 2025 RYGNeco. All rights reserved.</p>
-            </div>
+            <div class="footer-bottom"><p>&copy; 2025 RYGNeco. Prototype archive.</p></div>
         </div>
     </footer>
 
     <script src="script.js"></script>
 </body>
-</html> 
+</html>
