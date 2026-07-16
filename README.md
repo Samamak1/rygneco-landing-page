@@ -1,6 +1,6 @@
-# RYGNeco Landing Page — 2025 Marketing-Site Redesign
+# RYGNeco Landing Page - 2025 Marketing-Site Redesign
 
-The marketing-site redesign for **RYGNeco**, an e-waste recycling startup, built in 2025 within RYGNeco (co-founded with Leila Meyer, CEO & lead developer). A fully standalone static site — hand-written HTML5, CSS3, and vanilla JavaScript, no frameworks and no build step — that repositions RYGNeco from "recycler" to an intelligent e-waste management platform that turns electronic waste disposal into measurable business value.
+The marketing-site redesign for **RYGNeco**, an e-waste recycling startup, built in 2025 within RYGNeco (co-founded with Leila Meyer, CEO & lead developer). A fully standalone static site - hand-written HTML5, CSS3, and vanilla JavaScript, no frameworks and no build step - that repositions RYGNeco from "recycler" to an intelligent e-waste management platform that turns electronic waste disposal into measurable business value.
 
 ## Features
 
@@ -57,7 +57,7 @@ The landing page positions RYGNeco as more than just an e-waste recycler:
 
 ## Asset Note
 
-`images/` contains licensed VectorStock illustration packs kept in their original delivery formats (`.ai`, `.eps`, `.svg`, `.pdf`, `.png`, `.jpg`) for design fidelity — the site itself only references the web-ready exports. These are third-party licensed assets, not original artwork.
+`images/` contains licensed VectorStock illustration packs kept in their original delivery formats (`.ai`, `.eps`, `.svg`, `.pdf`, `.png`, `.jpg`) for design fidelity - the site itself only references the web-ready exports. These are third-party licensed assets, not original artwork.
 
 ## Browser Support
 
